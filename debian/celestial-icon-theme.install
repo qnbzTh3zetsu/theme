@@ -1,0 +1,5 @@
+#!/bin/sh
+# Celestial Dark icon theme.
+exec debian/install-built <<'LIST'
+icons/Celestial-Dark usr/share/icons
+LIST

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="folder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="55%" stop-color="#7046D8"/>
+      <stop offset="100%" stop-color="#31205B"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M7 15 Q7 10 12 10 H26 L32 17 H52
+           Q58 17 58 23 V47 Q58 53 52 53 H12
+           Q7 53 7 47 Z"
+        fill="#31205B"/>
+
+  <path d="M6 25 Q6 21 11 21 H53
+           Q58 21 58 26 V47 Q58 53 52 53 H12
+           Q6 53 6 47 Z"
+        fill="url(#folder)"
+        stroke="#C4A8FF"
+        stroke-width="1.4"/>
+
+  <path d="M9 26 Q9 24 13 24 H51"
+        fill="none"
+        stroke="#E9DDFF"
+        stroke-width="2"
+        stroke-linecap="round"/>
+
+  <path d="M43 36 L45 40 L49 42 L45 44 L43 48 L41 44 L37 42 L41 40 Z"
+        fill="#E9DDFF"/>
+</svg>

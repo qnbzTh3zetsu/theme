@@ -1,0 +1,5 @@
+#!/bin/sh
+# Celestial Liquid Glass Plasma desktop theme.
+exec debian/install-built <<'LIST'
+desktoptheme/celestial usr/share/plasma/desktoptheme
+LIST

@@ -1,0 +1,13 @@
+[Icon Theme]
+Name=Celestial Dark
+Comment=Celestial OS folder icon theme
+Inherits=Raye-Dark
+Example=folder
+Directories=places/scalable
+
+[places/scalable]
+Size=64
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Places

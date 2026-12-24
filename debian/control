@@ -159,6 +159,22 @@ Description: Raye Linux icons
  the Settings categories and the small monoline icons in the taskbar
  tray. A light and a dark variant.
 
+Package: celestial-theme
+Architecture: all
+Depends: plasma-workspace (>= 4:6.0),
+         ${misc:Depends}
+Description: Celestial OS Liquid Glass Plasma theme
+ The Celestial Plasma desktop theme with translucent surfaces,
+ rounded panel artwork and matching blur assets.
+
+Package: celestial-icon-theme
+Architecture: all
+Depends: raye-icon-theme,
+         ${misc:Depends}
+Description: Celestial OS dark icon theme
+ The Celestial Dark icon overlay, including custom folder artwork.
+ It inherits the remaining icons from Raye-Dark.
+
 Package: raye-cursor-theme
 Architecture: all
 Depends: ${misc:Depends}

@@ -1,0 +1,15 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "techoraye"
+            }
+        ],
+        "Description": "Celestial OS translucent Plasma desktop theme, derived from Raye Linux.",
+        "Id": "celestial",
+        "License": "GPL-3.0-or-later",
+        "Name": "Celestial Liquid Glass",
+        "Version": "0.2"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
